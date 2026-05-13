@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Arcade Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <canvas id="gameCanvas" width="300" height="600"></canvas>
+
+  <div class="sidebar">
+    <h1>ARCADE</h1>
+
+    <p>Game: <span id="modeText">Tetris</span></p>
+    <p>Score: <span id="score">0</span></p>
+    <p>High Score: <span id="highScore">0</span></p>
+
+    <button id="tetrisBtn">Play Tetris</button>
+    <button id="snakeBtn">Play Snake</button>
+
+    <button id="pauseBtn">Pause</button>
+    <button id="resetBtn">Reset</button>
+
+    <div class="controls">
+      <h3>Controls</h3>
+      <p>Arrow Keys = Move</p>
+      <p>UP = Rotate in Tetris</p>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
